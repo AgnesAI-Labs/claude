@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "@open-pets/claude",
+  "version": "5.0.0",
   "canonicalId": "npm:@open-pets/claude@5.0.0",
+  "originRepo": "OpenPetsHQ/openpets",
   "sourceDigest": "sha256:e3505dddf8276f0a128cce80bb2339020653909711aedd79e79e4ef117f39b4a",
-  "candidateDigest": "sha256:c4992a4f39d9a369348e84013f41e96f7fdb8447a37a7454cde314419908fa11"
+  "candidateDigest": "sha256:c4992a4f39d9a369348e84013f41e96f7fdb8447a37a7454cde314419908fa11",
+  "updatedAt": "2026-12-22T11:39:14.168Z"
 }
